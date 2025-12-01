@@ -11,6 +11,9 @@ export default defineConfig(({ mode }) => ({
   },
   resolve: {
     mainFields: ['module'],
+    alias: {
+      'ngx-locale': '/Users/hassan/Projects/@ngx-locale/projects/ngx-locale/src/public-api.ts'
+    }
   },
   plugins: [
     analog(),
