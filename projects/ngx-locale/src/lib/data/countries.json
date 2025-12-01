@@ -1,0 +1,2170 @@
+[
+  {
+    "code": "AD",
+    "name": "Andorra",
+    "dialCode": "+376",
+    "currency": "EUR",
+    "timezone": "Europe/Andorra",
+    "continent": "Europe"
+  },
+  {
+    "code": "AE",
+    "name": "United Arab Emirates",
+    "dialCode": "+971",
+    "currency": "AED",
+    "timezone": "Asia/Dubai",
+    "continent": "Asia"
+  },
+  {
+    "code": "AF",
+    "name": "Afghanistan",
+    "dialCode": "+93",
+    "currency": "AFN",
+    "timezone": "Asia/Kabul",
+    "continent": "Asia"
+  },
+  {
+    "code": "AG",
+    "name": "Antigua and Barbuda",
+    "dialCode": "+1-268",
+    "currency": "XCD",
+    "timezone": "America/Antigua",
+    "continent": "North America"
+  },
+  {
+    "code": "AI",
+    "name": "Anguilla",
+    "dialCode": "+1-264",
+    "currency": "XCD",
+    "timezone": "America/Anguilla",
+    "continent": "North America"
+  },
+  {
+    "code": "AL",
+    "name": "Albania",
+    "dialCode": "+355",
+    "currency": "ALL",
+    "timezone": "Europe/Tirane",
+    "continent": "Europe"
+  },
+  {
+    "code": "AM",
+    "name": "Armenia",
+    "dialCode": "+374",
+    "currency": "AMD",
+    "timezone": "Asia/Yerevan",
+    "continent": "Asia"
+  },
+  {
+    "code": "AO",
+    "name": "Angola",
+    "dialCode": "+244",
+    "currency": "AOA",
+    "timezone": "Africa/Luanda",
+    "continent": "Africa"
+  },
+  {
+    "code": "AQ",
+    "name": "Antarctica",
+    "dialCode": "TODO",
+    "currency": "TODO",
+    "timezone": "TODO",
+    "continent": "Antarctica"
+  },
+  {
+    "code": "AR",
+    "name": "Argentina",
+    "dialCode": "+54",
+    "currency": "ARS",
+    "timezone": "America/Argentina/Buenos_Aires",
+    "continent": "South America"
+  },
+  {
+    "code": "ARAB",
+    "name": "Arab League",
+    "dialCode": "TODO",
+    "currency": "TODO",
+    "timezone": "TODO",
+    "continent": "TODO"
+  },
+  {
+    "code": "AS",
+    "name": "American Samoa",
+    "dialCode": "+1-684",
+    "currency": "USD",
+    "timezone": "Pacific/Pago_Pago",
+    "continent": "Oceania"
+  },
+  {
+    "code": "ASEAN",
+    "name": "ASEAN",
+    "dialCode": "TODO",
+    "currency": "TODO",
+    "timezone": "TODO",
+    "continent": "TODO"
+  },
+  {
+    "code": "AT",
+    "name": "Austria",
+    "dialCode": "+43",
+    "currency": "EUR",
+    "timezone": "Europe/Vienna",
+    "continent": "Europe"
+  },
+  {
+    "code": "AU",
+    "name": "Australia",
+    "dialCode": "+61",
+    "currency": "AUD",
+    "timezone": "Australia/Sydney",
+    "continent": "Oceania"
+  },
+  {
+    "code": "AW",
+    "name": "Aruba",
+    "dialCode": "+297",
+    "currency": "AWG",
+    "timezone": "America/Aruba",
+    "continent": "North America"
+  },
+  {
+    "code": "AX",
+    "name": "Åland Islands",
+    "dialCode": "+358-18",
+    "currency": "EUR",
+    "timezone": "Europe/Mariehamn",
+    "continent": "Europe"
+  },
+  {
+    "code": "AZ",
+    "name": "Azerbaijan",
+    "dialCode": "+994",
+    "currency": "AZN",
+    "timezone": "Asia/Baku",
+    "continent": "Asia"
+  },
+  {
+    "code": "BA",
+    "name": "Bosnia and Herzegovina",
+    "dialCode": "+387",
+    "currency": "BAM",
+    "timezone": "Europe/Sarajevo",
+    "continent": "Europe"
+  },
+  {
+    "code": "BB",
+    "name": "Barbados",
+    "dialCode": "+1-246",
+    "currency": "BBD",
+    "timezone": "America/Barbados",
+    "continent": "North America"
+  },
+  {
+    "code": "BD",
+    "name": "Bangladesh",
+    "dialCode": "+880",
+    "currency": "BDT",
+    "timezone": "Asia/Dhaka",
+    "continent": "Asia"
+  },
+  {
+    "code": "BE",
+    "name": "Belgium",
+    "dialCode": "+32",
+    "currency": "EUR",
+    "timezone": "Europe/Brussels",
+    "continent": "Europe"
+  },
+  {
+    "code": "BF",
+    "name": "Burkina Faso",
+    "dialCode": "+226",
+    "currency": "XOF",
+    "timezone": "Africa/Ouagadougou",
+    "continent": "Africa"
+  },
+  {
+    "code": "BG",
+    "name": "Bulgaria",
+    "dialCode": "+359",
+    "currency": "BGN",
+    "timezone": "Europe/Sofia",
+    "continent": "Europe"
+  },
+  {
+    "code": "BH",
+    "name": "Bahrain",
+    "dialCode": "+973",
+    "currency": "BHD",
+    "timezone": "Asia/Bahrain",
+    "continent": "Asia"
+  },
+  {
+    "code": "BI",
+    "name": "Burundi",
+    "dialCode": "+257",
+    "currency": "BIF",
+    "timezone": "Africa/Bujumbura",
+    "continent": "Africa"
+  },
+  {
+    "code": "BJ",
+    "name": "Benin",
+    "dialCode": "+229",
+    "currency": "XOF",
+    "timezone": "Africa/Porto-Novo",
+    "continent": "Africa"
+  },
+  {
+    "code": "BL",
+    "name": "Saint Barthélemy",
+    "dialCode": "+590",
+    "currency": "EUR",
+    "timezone": "America/St_Barthelemy",
+    "continent": "North America"
+  },
+  {
+    "code": "BM",
+    "name": "Bermuda",
+    "dialCode": "+1-441",
+    "currency": "BMD",
+    "timezone": "Atlantic/Bermuda",
+    "continent": "North America"
+  },
+  {
+    "code": "BN",
+    "name": "Brunei",
+    "dialCode": "+673",
+    "currency": "BND",
+    "timezone": "Asia/Brunei",
+    "continent": "Asia"
+  },
+  {
+    "code": "BO",
+    "name": "Bolivia",
+    "dialCode": "+591",
+    "currency": "BOB",
+    "timezone": "America/La_Paz",
+    "continent": "South America"
+  },
+  {
+    "code": "BQ",
+    "name": "Caribbean Netherlands",
+    "dialCode": "+599",
+    "currency": "USD",
+    "timezone": "America/Kralendijk",
+    "continent": "North America"
+  },
+  {
+    "code": "BR",
+    "name": "Brazil",
+    "dialCode": "+55",
+    "currency": "BRL",
+    "timezone": "America/Sao_Paulo",
+    "continent": "South America"
+  },
+  {
+    "code": "BS",
+    "name": "Bahamas",
+    "dialCode": "+1-242",
+    "currency": "BSD",
+    "timezone": "America/Nassau",
+    "continent": "North America"
+  },
+  {
+    "code": "BT",
+    "name": "Bhutan",
+    "dialCode": "+975",
+    "currency": "BTN",
+    "timezone": "Asia/Thimphu",
+    "continent": "Asia"
+  },
+  {
+    "code": "BV",
+    "name": "Bouvet Island",
+    "dialCode": "TODO",
+    "currency": "TODO",
+    "timezone": "TODO",
+    "continent": "Antarctica"
+  },
+  {
+    "code": "BW",
+    "name": "Botswana",
+    "dialCode": "+267",
+    "currency": "BWP",
+    "timezone": "Africa/Gaborone",
+    "continent": "Africa"
+  },
+  {
+    "code": "BY",
+    "name": "Belarus",
+    "dialCode": "+375",
+    "currency": "BYN",
+    "timezone": "Europe/Minsk",
+    "continent": "Europe"
+  },
+  {
+    "code": "BZ",
+    "name": "Belize",
+    "dialCode": "+501",
+    "currency": "BZD",
+    "timezone": "America/Belize",
+    "continent": "North America"
+  },
+  {
+    "code": "CA",
+    "name": "Canada",
+    "dialCode": "+1",
+    "currency": "CAD",
+    "timezone": "America/Toronto",
+    "continent": "North America"
+  },
+  {
+    "code": "CC",
+    "name": "Cocos Islands",
+    "dialCode": "+61",
+    "currency": "AUD",
+    "timezone": "Indian/Cocos",
+    "continent": "Asia"
+  },
+  {
+    "code": "CD",
+    "name": "Democratic Republic of the Congo",
+    "dialCode": "+243",
+    "currency": "CDF",
+    "timezone": "Africa/Kinshasa",
+    "continent": "Africa"
+  },
+  {
+    "code": "CEFTA",
+    "name": "CEFTA",
+    "dialCode": "TODO",
+    "currency": "TODO",
+    "timezone": "TODO",
+    "continent": "TODO"
+  },
+  {
+    "code": "CF",
+    "name": "Central African Republic",
+    "dialCode": "+236",
+    "currency": "XAF",
+    "timezone": "Africa/Bangui",
+    "continent": "Africa"
+  },
+  {
+    "code": "CG",
+    "name": "Republic of the Congo",
+    "dialCode": "+242",
+    "currency": "XAF",
+    "timezone": "Africa/Brazzaville",
+    "continent": "Africa"
+  },
+  {
+    "code": "CH",
+    "name": "Switzerland",
+    "dialCode": "+41",
+    "currency": "CHF",
+    "timezone": "Europe/Zurich",
+    "continent": "Europe"
+  },
+  {
+    "code": "CI",
+    "name": "Côte d'Ivoire",
+    "dialCode": "+225",
+    "currency": "XOF",
+    "timezone": "Africa/Abidjan",
+    "continent": "Africa"
+  },
+  {
+    "code": "CK",
+    "name": "Cook Islands",
+    "dialCode": "+682",
+    "currency": "NZD",
+    "timezone": "Pacific/Rarotonga",
+    "continent": "Oceania"
+  },
+  {
+    "code": "CL",
+    "name": "Chile",
+    "dialCode": "+56",
+    "currency": "CLP",
+    "timezone": "America/Santiago",
+    "continent": "South America"
+  },
+  {
+    "code": "CM",
+    "name": "Cameroon",
+    "dialCode": "+237",
+    "currency": "XAF",
+    "timezone": "Africa/Douala",
+    "continent": "Africa"
+  },
+  {
+    "code": "CN",
+    "name": "China",
+    "dialCode": "+86",
+    "currency": "CNY",
+    "timezone": "Asia/Shanghai",
+    "continent": "Asia"
+  },
+  {
+    "code": "CO",
+    "name": "Colombia",
+    "dialCode": "+57",
+    "currency": "COP",
+    "timezone": "America/Bogota",
+    "continent": "South America"
+  },
+  {
+    "code": "CP",
+    "name": "Clipperton Island",
+    "dialCode": "TODO",
+    "currency": "TODO",
+    "timezone": "TODO",
+    "continent": "TODO"
+  },
+  {
+    "code": "CR",
+    "name": "Costa Rica",
+    "dialCode": "+506",
+    "currency": "CRC",
+    "timezone": "America/Costa_Rica",
+    "continent": "North America"
+  },
+  {
+    "code": "CU",
+    "name": "Cuba",
+    "dialCode": "+53",
+    "currency": "CUP",
+    "timezone": "America/Havana",
+    "continent": "North America"
+  },
+  {
+    "code": "CV",
+    "name": "Cape Verde",
+    "dialCode": "+238",
+    "currency": "CVE",
+    "timezone": "Atlantic/Cape_Verde",
+    "continent": "Africa"
+  },
+  {
+    "code": "CW",
+    "name": "Curaçao",
+    "dialCode": "+599",
+    "currency": "ANG",
+    "timezone": "America/Curacao",
+    "continent": "North America"
+  },
+  {
+    "code": "CX",
+    "name": "Christmas Island",
+    "dialCode": "+61",
+    "currency": "AUD",
+    "timezone": "Indian/Christmas",
+    "continent": "Asia"
+  },
+  {
+    "code": "CY",
+    "name": "Cyprus",
+    "dialCode": "+357",
+    "currency": "EUR",
+    "timezone": "Asia/Nicosia",
+    "continent": "Asia"
+  },
+  {
+    "code": "CZ",
+    "name": "Czech Republic",
+    "dialCode": "+420",
+    "currency": "CZK",
+    "timezone": "Europe/Prague",
+    "continent": "Europe"
+  },
+  {
+    "code": "DE",
+    "name": "Germany",
+    "dialCode": "+49",
+    "currency": "EUR",
+    "timezone": "Europe/Berlin",
+    "continent": "Europe"
+  },
+  {
+    "code": "DG",
+    "name": "Diego Garcia",
+    "dialCode": "TODO",
+    "currency": "TODO",
+    "timezone": "TODO",
+    "continent": "TODO"
+  },
+  {
+    "code": "DJ",
+    "name": "Djibouti",
+    "dialCode": "+253",
+    "currency": "DJF",
+    "timezone": "Africa/Djibouti",
+    "continent": "Africa"
+  },
+  {
+    "code": "DK",
+    "name": "Denmark",
+    "dialCode": "+45",
+    "currency": "DKK",
+    "timezone": "Europe/Copenhagen",
+    "continent": "Europe"
+  },
+  {
+    "code": "DM",
+    "name": "Dominica",
+    "dialCode": "+1-767",
+    "currency": "XCD",
+    "timezone": "America/Dominica",
+    "continent": "North America"
+  },
+  {
+    "code": "DO",
+    "name": "Dominican Republic",
+    "dialCode": "+1-809",
+    "currency": "DOP",
+    "timezone": "America/Santo_Domingo",
+    "continent": "North America"
+  },
+  {
+    "code": "DZ",
+    "name": "Algeria",
+    "dialCode": "+213",
+    "currency": "DZD",
+    "timezone": "Africa/Algiers",
+    "continent": "Africa"
+  },
+  {
+    "code": "EAC",
+    "name": "East African Community",
+    "dialCode": "TODO",
+    "currency": "TODO",
+    "timezone": "TODO",
+    "continent": "TODO"
+  },
+  {
+    "code": "EC",
+    "name": "Ecuador",
+    "dialCode": "+593",
+    "currency": "USD",
+    "timezone": "America/Guayaquil",
+    "continent": "South America"
+  },
+  {
+    "code": "EE",
+    "name": "Estonia",
+    "dialCode": "+372",
+    "currency": "EUR",
+    "timezone": "Europe/Tallinn",
+    "continent": "Europe"
+  },
+  {
+    "code": "EG",
+    "name": "Egypt",
+    "dialCode": "+20",
+    "currency": "EGP",
+    "timezone": "Africa/Cairo",
+    "continent": "Africa"
+  },
+  {
+    "code": "EH",
+    "name": "Western Sahara",
+    "dialCode": "TODO",
+    "currency": "TODO",
+    "timezone": "TODO",
+    "continent": "Africa"
+  },
+  {
+    "code": "ER",
+    "name": "Eritrea",
+    "dialCode": "+291",
+    "currency": "ERN",
+    "timezone": "Africa/Asmara",
+    "continent": "Africa"
+  },
+  {
+    "code": "ES",
+    "name": "Spain",
+    "dialCode": "+34",
+    "currency": "EUR",
+    "timezone": "Europe/Madrid",
+    "continent": "Europe"
+  },
+  {
+    "code": "ES-CT",
+    "name": "Catalonia",
+    "dialCode": "TODO",
+    "currency": "TODO",
+    "timezone": "TODO",
+    "continent": "Europe"
+  },
+  {
+    "code": "ES-GA",
+    "name": "Galicia",
+    "dialCode": "TODO",
+    "currency": "TODO",
+    "timezone": "TODO",
+    "continent": "Europe"
+  },
+  {
+    "code": "ES-PV",
+    "name": "Basque Country",
+    "dialCode": "TODO",
+    "currency": "TODO",
+    "timezone": "TODO",
+    "continent": "Europe"
+  },
+  {
+    "code": "ET",
+    "name": "Ethiopia",
+    "dialCode": "+251",
+    "currency": "ETB",
+    "timezone": "Africa/Addis_Ababa",
+    "continent": "Africa"
+  },
+  {
+    "code": "EU",
+    "name": "European Union",
+    "dialCode": "TODO",
+    "currency": "TODO",
+    "timezone": "TODO",
+    "continent": "TODO"
+  },
+  {
+    "code": "FI",
+    "name": "Finland",
+    "dialCode": "+358",
+    "currency": "EUR",
+    "timezone": "Europe/Helsinki",
+    "continent": "Europe"
+  },
+  {
+    "code": "FJ",
+    "name": "Fiji",
+    "dialCode": "+679",
+    "currency": "FJD",
+    "timezone": "Pacific/Fiji",
+    "continent": "Oceania"
+  },
+  {
+    "code": "FK",
+    "name": "Falkland Islands",
+    "dialCode": "+500",
+    "currency": "FKP",
+    "timezone": "Atlantic/Stanley",
+    "continent": "South America"
+  },
+  {
+    "code": "FM",
+    "name": "Micronesia",
+    "dialCode": "+691",
+    "currency": "USD",
+    "timezone": "Pacific/Pohnpei",
+    "continent": "Oceania"
+  },
+  {
+    "code": "FO",
+    "name": "Faroe Islands",
+    "dialCode": "+298",
+    "currency": "DKK",
+    "timezone": "Atlantic/Faroe",
+    "continent": "Europe"
+  },
+  {
+    "code": "FR",
+    "name": "France",
+    "dialCode": "+33",
+    "currency": "EUR",
+    "timezone": "Europe/Paris",
+    "continent": "Europe"
+  },
+  {
+    "code": "GA",
+    "name": "Gabon",
+    "dialCode": "+241",
+    "currency": "XAF",
+    "timezone": "Africa/Libreville",
+    "continent": "Africa"
+  },
+  {
+    "code": "GB",
+    "name": "United Kingdom",
+    "dialCode": "+44",
+    "currency": "GBP",
+    "timezone": "Europe/London",
+    "continent": "Europe"
+  },
+  {
+    "code": "GB-ENG",
+    "name": "England",
+    "dialCode": "TODO",
+    "currency": "TODO",
+    "timezone": "TODO",
+    "continent": "Europe"
+  },
+  {
+    "code": "GB-NIR",
+    "name": "Northern Ireland",
+    "dialCode": "TODO",
+    "currency": "TODO",
+    "timezone": "TODO",
+    "continent": "Europe"
+  },
+  {
+    "code": "GB-SCT",
+    "name": "Scotland",
+    "dialCode": "TODO",
+    "currency": "TODO",
+    "timezone": "TODO",
+    "continent": "Europe"
+  },
+  {
+    "code": "GB-WLS",
+    "name": "Wales",
+    "dialCode": "TODO",
+    "currency": "TODO",
+    "timezone": "TODO",
+    "continent": "Europe"
+  },
+  {
+    "code": "GD",
+    "name": "Grenada",
+    "dialCode": "+1-473",
+    "currency": "XCD",
+    "timezone": "America/Grenada",
+    "continent": "North America"
+  },
+  {
+    "code": "GE",
+    "name": "Georgia",
+    "dialCode": "+995",
+    "currency": "GEL",
+    "timezone": "Asia/Tbilisi",
+    "continent": "Asia"
+  },
+  {
+    "code": "GF",
+    "name": "French Guiana",
+    "dialCode": "+594",
+    "currency": "EUR",
+    "timezone": "America/Cayenne",
+    "continent": "South America"
+  },
+  {
+    "code": "GG",
+    "name": "Guernsey",
+    "dialCode": "+44",
+    "currency": "GBP",
+    "timezone": "Europe/Guernsey",
+    "continent": "Europe"
+  },
+  {
+    "code": "GH",
+    "name": "Ghana",
+    "dialCode": "+233",
+    "currency": "GHS",
+    "timezone": "Africa/Accra",
+    "continent": "Africa"
+  },
+  {
+    "code": "GI",
+    "name": "Gibraltar",
+    "dialCode": "+350",
+    "currency": "GIP",
+    "timezone": "Europe/Gibraltar",
+    "continent": "Europe"
+  },
+  {
+    "code": "GL",
+    "name": "Greenland",
+    "dialCode": "+299",
+    "currency": "DKK",
+    "timezone": "America/Godthab",
+    "continent": "North America"
+  },
+  {
+    "code": "GM",
+    "name": "Gambia",
+    "dialCode": "+220",
+    "currency": "GMD",
+    "timezone": "Africa/Banjul",
+    "continent": "Africa"
+  },
+  {
+    "code": "GN",
+    "name": "Guinea",
+    "dialCode": "+224",
+    "currency": "GNF",
+    "timezone": "Africa/Conakry",
+    "continent": "Africa"
+  },
+  {
+    "code": "GP",
+    "name": "Guadeloupe",
+    "dialCode": "+590",
+    "currency": "EUR",
+    "timezone": "America/Guadeloupe",
+    "continent": "North America"
+  },
+  {
+    "code": "GQ",
+    "name": "Equatorial Guinea",
+    "dialCode": "+240",
+    "currency": "XAF",
+    "timezone": "Africa/Malabo",
+    "continent": "Africa"
+  },
+  {
+    "code": "GR",
+    "name": "Greece",
+    "dialCode": "+30",
+    "currency": "EUR",
+    "timezone": "Europe/Athens",
+    "continent": "Europe"
+  },
+  {
+    "code": "GS",
+    "name": "South Georgia",
+    "dialCode": "TODO",
+    "currency": "TODO",
+    "timezone": "TODO",
+    "continent": "Antarctica"
+  },
+  {
+    "code": "GT",
+    "name": "Guatemala",
+    "dialCode": "+502",
+    "currency": "GTQ",
+    "timezone": "America/Guatemala",
+    "continent": "North America"
+  },
+  {
+    "code": "GU",
+    "name": "Guam",
+    "dialCode": "+1-671",
+    "currency": "USD",
+    "timezone": "Pacific/Guam",
+    "continent": "Oceania"
+  },
+  {
+    "code": "GW",
+    "name": "Guinea-Bissau",
+    "dialCode": "+245",
+    "currency": "XOF",
+    "timezone": "Africa/Bissau",
+    "continent": "Africa"
+  },
+  {
+    "code": "GY",
+    "name": "Guyana",
+    "dialCode": "+592",
+    "currency": "GYD",
+    "timezone": "America/Guyana",
+    "continent": "South America"
+  },
+  {
+    "code": "HK",
+    "name": "Hong Kong",
+    "dialCode": "+852",
+    "currency": "HKD",
+    "timezone": "Asia/Hong_Kong",
+    "continent": "Asia"
+  },
+  {
+    "code": "HM",
+    "name": "Heard Island",
+    "dialCode": "TODO",
+    "currency": "TODO",
+    "timezone": "TODO",
+    "continent": "Antarctica"
+  },
+  {
+    "code": "HN",
+    "name": "Honduras",
+    "dialCode": "+504",
+    "currency": "HNL",
+    "timezone": "America/Tegucigalpa",
+    "continent": "North America"
+  },
+  {
+    "code": "HR",
+    "name": "Croatia",
+    "dialCode": "+385",
+    "currency": "HRK",
+    "timezone": "Europe/Zagreb",
+    "continent": "Europe"
+  },
+  {
+    "code": "HT",
+    "name": "Haiti",
+    "dialCode": "+509",
+    "currency": "HTG",
+    "timezone": "America/Port-au-Prince",
+    "continent": "North America"
+  },
+  {
+    "code": "HU",
+    "name": "Hungary",
+    "dialCode": "+36",
+    "currency": "HUF",
+    "timezone": "Europe/Budapest",
+    "continent": "Europe"
+  },
+  {
+    "code": "IC",
+    "name": "Canary Islands",
+    "dialCode": "TODO",
+    "currency": "TODO",
+    "timezone": "TODO",
+    "continent": "Africa"
+  },
+  {
+    "code": "ID",
+    "name": "Indonesia",
+    "dialCode": "+62",
+    "currency": "IDR",
+    "timezone": "Asia/Jakarta",
+    "continent": "Asia"
+  },
+  {
+    "code": "IE",
+    "name": "Ireland",
+    "dialCode": "+353",
+    "currency": "EUR",
+    "timezone": "Europe/Dublin",
+    "continent": "Europe"
+  },
+  {
+    "code": "IL",
+    "name": "Israel",
+    "dialCode": "+972",
+    "currency": "ILS",
+    "timezone": "Asia/Jerusalem",
+    "continent": "Asia"
+  },
+  {
+    "code": "IM",
+    "name": "Isle of Man",
+    "dialCode": "+44",
+    "currency": "GBP",
+    "timezone": "Europe/Isle_of_Man",
+    "continent": "Europe"
+  },
+  {
+    "code": "IN",
+    "name": "India",
+    "dialCode": "+91",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "continent": "Asia"
+  },
+  {
+    "code": "IO",
+    "name": "British Indian Ocean Territory",
+    "dialCode": "+246",
+    "currency": "USD",
+    "timezone": "Indian/Chagos",
+    "continent": "Asia"
+  },
+  {
+    "code": "IQ",
+    "name": "Iraq",
+    "dialCode": "+964",
+    "currency": "IQD",
+    "timezone": "Asia/Baghdad",
+    "continent": "Asia"
+  },
+  {
+    "code": "IR",
+    "name": "Iran",
+    "dialCode": "+98",
+    "currency": "IRR",
+    "timezone": "Asia/Tehran",
+    "continent": "Asia"
+  },
+  {
+    "code": "IS",
+    "name": "Iceland",
+    "dialCode": "+354",
+    "currency": "ISK",
+    "timezone": "Atlantic/Reykjavik",
+    "continent": "Europe"
+  },
+  {
+    "code": "IT",
+    "name": "Italy",
+    "dialCode": "+39",
+    "currency": "EUR",
+    "timezone": "Europe/Rome",
+    "continent": "Europe"
+  },
+  {
+    "code": "JE",
+    "name": "Jersey",
+    "dialCode": "+44",
+    "currency": "GBP",
+    "timezone": "Europe/Jersey",
+    "continent": "Europe"
+  },
+  {
+    "code": "JM",
+    "name": "Jamaica",
+    "dialCode": "+1-876",
+    "currency": "JMD",
+    "timezone": "America/Jamaica",
+    "continent": "North America"
+  },
+  {
+    "code": "JO",
+    "name": "Jordan",
+    "dialCode": "+962",
+    "currency": "JOD",
+    "timezone": "Asia/Amman",
+    "continent": "Asia"
+  },
+  {
+    "code": "JP",
+    "name": "Japan",
+    "dialCode": "+81",
+    "currency": "JPY",
+    "timezone": "Asia/Tokyo",
+    "continent": "Asia"
+  },
+  {
+    "code": "KE",
+    "name": "Kenya",
+    "dialCode": "+254",
+    "currency": "KES",
+    "timezone": "Africa/Nairobi",
+    "continent": "Africa"
+  },
+  {
+    "code": "KG",
+    "name": "Kyrgyzstan",
+    "dialCode": "+996",
+    "currency": "KGS",
+    "timezone": "Asia/Bishkek",
+    "continent": "Asia"
+  },
+  {
+    "code": "KH",
+    "name": "Cambodia",
+    "dialCode": "+855",
+    "currency": "KHR",
+    "timezone": "Asia/Phnom_Penh",
+    "continent": "Asia"
+  },
+  {
+    "code": "KI",
+    "name": "Kiribati",
+    "dialCode": "+686",
+    "currency": "AUD",
+    "timezone": "Pacific/Tarawa",
+    "continent": "Oceania"
+  },
+  {
+    "code": "KM",
+    "name": "Comoros",
+    "dialCode": "+269",
+    "currency": "KMF",
+    "timezone": "Indian/Comoro",
+    "continent": "Africa"
+  },
+  {
+    "code": "KN",
+    "name": "Saint Kitts and Nevis",
+    "dialCode": "+1-869",
+    "currency": "XCD",
+    "timezone": "America/St_Kitts",
+    "continent": "North America"
+  },
+  {
+    "code": "KP",
+    "name": "North Korea",
+    "dialCode": "+850",
+    "currency": "KPW",
+    "timezone": "Asia/Pyongyang",
+    "continent": "Asia"
+  },
+  {
+    "code": "KR",
+    "name": "South Korea",
+    "dialCode": "+82",
+    "currency": "KRW",
+    "timezone": "Asia/Seoul",
+    "continent": "Asia"
+  },
+  {
+    "code": "KW",
+    "name": "Kuwait",
+    "dialCode": "+965",
+    "currency": "KWD",
+    "timezone": "Asia/Kuwait",
+    "continent": "Asia"
+  },
+  {
+    "code": "KY",
+    "name": "Cayman Islands",
+    "dialCode": "+1-345",
+    "currency": "KYD",
+    "timezone": "America/Cayman",
+    "continent": "North America"
+  },
+  {
+    "code": "KZ",
+    "name": "Kazakhstan",
+    "dialCode": "+7",
+    "currency": "KZT",
+    "timezone": "Asia/Almaty",
+    "continent": "Asia"
+  },
+  {
+    "code": "LA",
+    "name": "Laos",
+    "dialCode": "+856",
+    "currency": "LAK",
+    "timezone": "Asia/Vientiane",
+    "continent": "Asia"
+  },
+  {
+    "code": "LB",
+    "name": "Lebanon",
+    "dialCode": "+961",
+    "currency": "LBP",
+    "timezone": "Asia/Beirut",
+    "continent": "Asia"
+  },
+  {
+    "code": "LC",
+    "name": "Saint Lucia",
+    "dialCode": "+1-758",
+    "currency": "XCD",
+    "timezone": "America/St_Lucia",
+    "continent": "North America"
+  },
+  {
+    "code": "LI",
+    "name": "Liechtenstein",
+    "dialCode": "+423",
+    "currency": "CHF",
+    "timezone": "Europe/Vaduz",
+    "continent": "Europe"
+  },
+  {
+    "code": "LK",
+    "name": "Sri Lanka",
+    "dialCode": "+94",
+    "currency": "LKR",
+    "timezone": "Asia/Colombo",
+    "continent": "Asia"
+  },
+  {
+    "code": "LR",
+    "name": "Liberia",
+    "dialCode": "+231",
+    "currency": "LRD",
+    "timezone": "Africa/Monrovia",
+    "continent": "Africa"
+  },
+  {
+    "code": "LS",
+    "name": "Lesotho",
+    "dialCode": "+266",
+    "currency": "LSL",
+    "timezone": "Africa/Maseru",
+    "continent": "Africa"
+  },
+  {
+    "code": "LT",
+    "name": "Lithuania",
+    "dialCode": "+370",
+    "currency": "EUR",
+    "timezone": "Europe/Vilnius",
+    "continent": "Europe"
+  },
+  {
+    "code": "LU",
+    "name": "Luxembourg",
+    "dialCode": "+352",
+    "currency": "EUR",
+    "timezone": "Europe/Luxembourg",
+    "continent": "Europe"
+  },
+  {
+    "code": "LV",
+    "name": "Latvia",
+    "dialCode": "+371",
+    "currency": "EUR",
+    "timezone": "Europe/Riga",
+    "continent": "Europe"
+  },
+  {
+    "code": "LY",
+    "name": "Libya",
+    "dialCode": "+218",
+    "currency": "LYD",
+    "timezone": "Africa/Tripoli",
+    "continent": "Africa"
+  },
+  {
+    "code": "MA",
+    "name": "Morocco",
+    "dialCode": "+212",
+    "currency": "MAD",
+    "timezone": "Africa/Casablanca",
+    "continent": "Africa"
+  },
+  {
+    "code": "MC",
+    "name": "Monaco",
+    "dialCode": "+377",
+    "currency": "EUR",
+    "timezone": "Europe/Monaco",
+    "continent": "Europe"
+  },
+  {
+    "code": "MD",
+    "name": "Moldova",
+    "dialCode": "+373",
+    "currency": "MDL",
+    "timezone": "Europe/Chisinau",
+    "continent": "Europe"
+  },
+  {
+    "code": "ME",
+    "name": "Montenegro",
+    "dialCode": "+382",
+    "currency": "EUR",
+    "timezone": "Europe/Podgorica",
+    "continent": "Europe"
+  },
+  {
+    "code": "MF",
+    "name": "Saint Martin",
+    "dialCode": "+590",
+    "currency": "EUR",
+    "timezone": "America/Marigot",
+    "continent": "North America"
+  },
+  {
+    "code": "MG",
+    "name": "Madagascar",
+    "dialCode": "+261",
+    "currency": "MGA",
+    "timezone": "Indian/Antananarivo",
+    "continent": "Africa"
+  },
+  {
+    "code": "MH",
+    "name": "Marshall Islands",
+    "dialCode": "+692",
+    "currency": "USD",
+    "timezone": "Pacific/Majuro",
+    "continent": "Oceania"
+  },
+  {
+    "code": "MK",
+    "name": "North Macedonia",
+    "dialCode": "+389",
+    "currency": "MKD",
+    "timezone": "Europe/Skopje",
+    "continent": "Europe"
+  },
+  {
+    "code": "ML",
+    "name": "Mali",
+    "dialCode": "+223",
+    "currency": "XOF",
+    "timezone": "Africa/Bamako",
+    "continent": "Africa"
+  },
+  {
+    "code": "MM",
+    "name": "Myanmar",
+    "dialCode": "+95",
+    "currency": "MMK",
+    "timezone": "Asia/Yangon",
+    "continent": "Asia"
+  },
+  {
+    "code": "MN",
+    "name": "Mongolia",
+    "dialCode": "+976",
+    "currency": "MNT",
+    "timezone": "Asia/Ulaanbaatar",
+    "continent": "Asia"
+  },
+  {
+    "code": "MO",
+    "name": "Macau",
+    "dialCode": "+853",
+    "currency": "MOP",
+    "timezone": "Asia/Macau",
+    "continent": "Asia"
+  },
+  {
+    "code": "MP",
+    "name": "Northern Mariana Islands",
+    "dialCode": "+1-670",
+    "currency": "USD",
+    "timezone": "Pacific/Saipan",
+    "continent": "Oceania"
+  },
+  {
+    "code": "MQ",
+    "name": "Martinique",
+    "dialCode": "+596",
+    "currency": "EUR",
+    "timezone": "America/Martinique",
+    "continent": "North America"
+  },
+  {
+    "code": "MR",
+    "name": "Mauritania",
+    "dialCode": "+222",
+    "currency": "MRU",
+    "timezone": "Africa/Nouakchott",
+    "continent": "Africa"
+  },
+  {
+    "code": "MS",
+    "name": "Montserrat",
+    "dialCode": "+1-664",
+    "currency": "XCD",
+    "timezone": "America/Montserrat",
+    "continent": "North America"
+  },
+  {
+    "code": "MT",
+    "name": "Malta",
+    "dialCode": "+356",
+    "currency": "EUR",
+    "timezone": "Europe/Malta",
+    "continent": "Europe"
+  },
+  {
+    "code": "MU",
+    "name": "Mauritius",
+    "dialCode": "+230",
+    "currency": "MUR",
+    "timezone": "Indian/Mauritius",
+    "continent": "Africa"
+  },
+  {
+    "code": "MV",
+    "name": "Maldives",
+    "dialCode": "+960",
+    "currency": "MVR",
+    "timezone": "Indian/Maldives",
+    "continent": "Asia"
+  },
+  {
+    "code": "MW",
+    "name": "Malawi",
+    "dialCode": "+265",
+    "currency": "MWK",
+    "timezone": "Africa/Blantyre",
+    "continent": "Africa"
+  },
+  {
+    "code": "MX",
+    "name": "Mexico",
+    "dialCode": "+52",
+    "currency": "MXN",
+    "timezone": "America/Mexico_City",
+    "continent": "North America"
+  },
+  {
+    "code": "MY",
+    "name": "Malaysia",
+    "dialCode": "+60",
+    "currency": "MYR",
+    "timezone": "Asia/Kuala_Lumpur",
+    "continent": "Asia"
+  },
+  {
+    "code": "MZ",
+    "name": "Mozambique",
+    "dialCode": "+258",
+    "currency": "MZN",
+    "timezone": "Africa/Maputo",
+    "continent": "Africa"
+  },
+  {
+    "code": "NA",
+    "name": "Namibia",
+    "dialCode": "+264",
+    "currency": "NAD",
+    "timezone": "Africa/Windhoek",
+    "continent": "Africa"
+  },
+  {
+    "code": "NC",
+    "name": "New Caledonia",
+    "dialCode": "+687",
+    "currency": "XPF",
+    "timezone": "Pacific/Noumea",
+    "continent": "Oceania"
+  },
+  {
+    "code": "NE",
+    "name": "Niger",
+    "dialCode": "+227",
+    "currency": "XOF",
+    "timezone": "Africa/Niamey",
+    "continent": "Africa"
+  },
+  {
+    "code": "NF",
+    "name": "Norfolk Island",
+    "dialCode": "+672",
+    "currency": "AUD",
+    "timezone": "Pacific/Norfolk",
+    "continent": "Oceania"
+  },
+  {
+    "code": "NG",
+    "name": "Nigeria",
+    "dialCode": "+234",
+    "currency": "NGN",
+    "timezone": "Africa/Lagos",
+    "continent": "Africa"
+  },
+  {
+    "code": "NI",
+    "name": "Nicaragua",
+    "dialCode": "+505",
+    "currency": "NIO",
+    "timezone": "America/Managua",
+    "continent": "North America"
+  },
+  {
+    "code": "NL",
+    "name": "Netherlands",
+    "dialCode": "+31",
+    "currency": "EUR",
+    "timezone": "Europe/Amsterdam",
+    "continent": "Europe"
+  },
+  {
+    "code": "NO",
+    "name": "Norway",
+    "dialCode": "+47",
+    "currency": "NOK",
+    "timezone": "Europe/Oslo",
+    "continent": "Europe"
+  },
+  {
+    "code": "NP",
+    "name": "Nepal",
+    "dialCode": "+977",
+    "currency": "NPR",
+    "timezone": "Asia/Kathmandu",
+    "continent": "Asia"
+  },
+  {
+    "code": "NR",
+    "name": "Nauru",
+    "dialCode": "+674",
+    "currency": "AUD",
+    "timezone": "Pacific/Nauru",
+    "continent": "Oceania"
+  },
+  {
+    "code": "NU",
+    "name": "Niue",
+    "dialCode": "+683",
+    "currency": "NZD",
+    "timezone": "Pacific/Niue",
+    "continent": "Oceania"
+  },
+  {
+    "code": "NZ",
+    "name": "New Zealand",
+    "dialCode": "+64",
+    "currency": "NZD",
+    "timezone": "Pacific/Auckland",
+    "continent": "Oceania"
+  },
+  {
+    "code": "OM",
+    "name": "Oman",
+    "dialCode": "+968",
+    "currency": "OMR",
+    "timezone": "Asia/Muscat",
+    "continent": "Asia"
+  },
+  {
+    "code": "PA",
+    "name": "Panama",
+    "dialCode": "+507",
+    "currency": "PAB",
+    "timezone": "America/Panama",
+    "continent": "North America"
+  },
+  {
+    "code": "PC",
+    "name": "TODO",
+    "dialCode": "TODO",
+    "currency": "TODO",
+    "timezone": "TODO",
+    "continent": "TODO"
+  },
+  {
+    "code": "PE",
+    "name": "Peru",
+    "dialCode": "+51",
+    "currency": "PEN",
+    "timezone": "America/Lima",
+    "continent": "South America"
+  },
+  {
+    "code": "PF",
+    "name": "French Polynesia",
+    "dialCode": "+689",
+    "currency": "XPF",
+    "timezone": "Pacific/Tahiti",
+    "continent": "Oceania"
+  },
+  {
+    "code": "PG",
+    "name": "Papua New Guinea",
+    "dialCode": "+675",
+    "currency": "PGK",
+    "timezone": "Pacific/Port_Moresby",
+    "continent": "Oceania"
+  },
+  {
+    "code": "PH",
+    "name": "Philippines",
+    "dialCode": "+63",
+    "currency": "PHP",
+    "timezone": "Asia/Manila",
+    "continent": "Asia"
+  },
+  {
+    "code": "PK",
+    "name": "Pakistan",
+    "dialCode": "+92",
+    "currency": "PKR",
+    "timezone": "Asia/Karachi",
+    "continent": "Asia"
+  },
+  {
+    "code": "PL",
+    "name": "Poland",
+    "dialCode": "+48",
+    "currency": "PLN",
+    "timezone": "Europe/Warsaw",
+    "continent": "Europe"
+  },
+  {
+    "code": "PM",
+    "name": "Saint Pierre and Miquelon",
+    "dialCode": "+508",
+    "currency": "EUR",
+    "timezone": "America/Miquelon",
+    "continent": "North America"
+  },
+  {
+    "code": "PN",
+    "name": "Pitcairn Islands",
+    "dialCode": "+64",
+    "currency": "NZD",
+    "timezone": "Pacific/Pitcairn",
+    "continent": "Oceania"
+  },
+  {
+    "code": "PR",
+    "name": "Puerto Rico",
+    "dialCode": "+1-787",
+    "currency": "USD",
+    "timezone": "America/Puerto_Rico",
+    "continent": "North America"
+  },
+  {
+    "code": "PS",
+    "name": "Palestine",
+    "dialCode": "+970",
+    "currency": "ILS",
+    "timezone": "Asia/Gaza",
+    "continent": "Asia"
+  },
+  {
+    "code": "PT",
+    "name": "Portugal",
+    "dialCode": "+351",
+    "currency": "EUR",
+    "timezone": "Europe/Lisbon",
+    "continent": "Europe"
+  },
+  {
+    "code": "PW",
+    "name": "Palau",
+    "dialCode": "+680",
+    "currency": "USD",
+    "timezone": "Pacific/Palau",
+    "continent": "Oceania"
+  },
+  {
+    "code": "PY",
+    "name": "Paraguay",
+    "dialCode": "+595",
+    "currency": "PYG",
+    "timezone": "America/Asuncion",
+    "continent": "South America"
+  },
+  {
+    "code": "QA",
+    "name": "Qatar",
+    "dialCode": "+974",
+    "currency": "QAR",
+    "timezone": "Asia/Qatar",
+    "continent": "Asia"
+  },
+  {
+    "code": "RE",
+    "name": "Réunion",
+    "dialCode": "+262",
+    "currency": "EUR",
+    "timezone": "Indian/Reunion",
+    "continent": "Africa"
+  },
+  {
+    "code": "RO",
+    "name": "Romania",
+    "dialCode": "+40",
+    "currency": "RON",
+    "timezone": "Europe/Bucharest",
+    "continent": "Europe"
+  },
+  {
+    "code": "RS",
+    "name": "Serbia",
+    "dialCode": "+381",
+    "currency": "RSD",
+    "timezone": "Europe/Belgrade",
+    "continent": "Europe"
+  },
+  {
+    "code": "RU",
+    "name": "Russia",
+    "dialCode": "+7",
+    "currency": "RUB",
+    "timezone": "Europe/Moscow",
+    "continent": "Europe"
+  },
+  {
+    "code": "RW",
+    "name": "Rwanda",
+    "dialCode": "+250",
+    "currency": "RWF",
+    "timezone": "Africa/Kigali",
+    "continent": "Africa"
+  },
+  {
+    "code": "SA",
+    "name": "Saudi Arabia",
+    "dialCode": "+966",
+    "currency": "SAR",
+    "timezone": "Asia/Riyadh",
+    "continent": "Asia"
+  },
+  {
+    "code": "SB",
+    "name": "Solomon Islands",
+    "dialCode": "+677",
+    "currency": "SBD",
+    "timezone": "Pacific/Guadalcanal",
+    "continent": "Oceania"
+  },
+  {
+    "code": "SC",
+    "name": "Seychelles",
+    "dialCode": "+248",
+    "currency": "SCR",
+    "timezone": "Indian/Mahe",
+    "continent": "Africa"
+  },
+  {
+    "code": "SD",
+    "name": "Sudan",
+    "dialCode": "+249",
+    "currency": "SDG",
+    "timezone": "Africa/Khartoum",
+    "continent": "Africa"
+  },
+  {
+    "code": "SE",
+    "name": "Sweden",
+    "dialCode": "+46",
+    "currency": "SEK",
+    "timezone": "Europe/Stockholm",
+    "continent": "Europe"
+  },
+  {
+    "code": "SG",
+    "name": "Singapore",
+    "dialCode": "+65",
+    "currency": "SGD",
+    "timezone": "Asia/Singapore",
+    "continent": "Asia"
+  },
+  {
+    "code": "SH",
+    "name": "Saint Helena",
+    "dialCode": "+290",
+    "currency": "SHP",
+    "timezone": "Atlantic/St_Helena",
+    "continent": "Africa"
+  },
+  {
+    "code": "SH-AC",
+    "name": "Ascension Island",
+    "dialCode": "+247",
+    "currency": "SHP",
+    "timezone": "Atlantic/Ascension",
+    "continent": "Africa"
+  },
+  {
+    "code": "SH-HL",
+    "name": "Saint Helena",
+    "dialCode": "+290",
+    "currency": "SHP",
+    "timezone": "Atlantic/St_Helena",
+    "continent": "Africa"
+  },
+  {
+    "code": "SH-TA",
+    "name": "Tristan da Cunha",
+    "dialCode": "+290",
+    "currency": "SHP",
+    "timezone": "Atlantic/St_Helena",
+    "continent": "Africa"
+  },
+  {
+    "code": "SI",
+    "name": "Slovenia",
+    "dialCode": "+386",
+    "currency": "EUR",
+    "timezone": "Europe/Ljubljana",
+    "continent": "Europe"
+  },
+  {
+    "code": "SJ",
+    "name": "Svalbard and Jan Mayen",
+    "dialCode": "+47",
+    "currency": "NOK",
+    "timezone": "Arctic/Longyearbyen",
+    "continent": "Europe"
+  },
+  {
+    "code": "SK",
+    "name": "Slovakia",
+    "dialCode": "+421",
+    "currency": "EUR",
+    "timezone": "Europe/Bratislava",
+    "continent": "Europe"
+  },
+  {
+    "code": "SL",
+    "name": "Sierra Leone",
+    "dialCode": "+232",
+    "currency": "SLL",
+    "timezone": "Africa/Freetown",
+    "continent": "Africa"
+  },
+  {
+    "code": "SM",
+    "name": "San Marino",
+    "dialCode": "+378",
+    "currency": "EUR",
+    "timezone": "Europe/San_Marino",
+    "continent": "Europe"
+  },
+  {
+    "code": "SN",
+    "name": "Senegal",
+    "dialCode": "+221",
+    "currency": "XOF",
+    "timezone": "Africa/Dakar",
+    "continent": "Africa"
+  },
+  {
+    "code": "SO",
+    "name": "Somalia",
+    "dialCode": "+252",
+    "currency": "SOS",
+    "timezone": "Africa/Mogadishu",
+    "continent": "Africa"
+  },
+  {
+    "code": "SR",
+    "name": "Suriname",
+    "dialCode": "+597",
+    "currency": "SRD",
+    "timezone": "America/Paramaribo",
+    "continent": "South America"
+  },
+  {
+    "code": "SS",
+    "name": "South Sudan",
+    "dialCode": "+211",
+    "currency": "SSP",
+    "timezone": "Africa/Juba",
+    "continent": "Africa"
+  },
+  {
+    "code": "ST",
+    "name": "São Tomé and Príncipe",
+    "dialCode": "+239",
+    "currency": "STN",
+    "timezone": "Africa/Sao_Tome",
+    "continent": "Africa"
+  },
+  {
+    "code": "SV",
+    "name": "El Salvador",
+    "dialCode": "+503",
+    "currency": "USD",
+    "timezone": "America/El_Salvador",
+    "continent": "North America"
+  },
+  {
+    "code": "SX",
+    "name": "Sint Maarten",
+    "dialCode": "+1-721",
+    "currency": "ANG",
+    "timezone": "America/Lower_Princes",
+    "continent": "North America"
+  },
+  {
+    "code": "SY",
+    "name": "Syria",
+    "dialCode": "+963",
+    "currency": "SYP",
+    "timezone": "Asia/Damascus",
+    "continent": "Asia"
+  },
+  {
+    "code": "SZ",
+    "name": "Eswatini",
+    "dialCode": "+268",
+    "currency": "SZL",
+    "timezone": "Africa/Mbabane",
+    "continent": "Africa"
+  },
+  {
+    "code": "TC",
+    "name": "Turks and Caicos Islands",
+    "dialCode": "+1-649",
+    "currency": "USD",
+    "timezone": "America/Grand_Turk",
+    "continent": "North America"
+  },
+  {
+    "code": "TD",
+    "name": "Chad",
+    "dialCode": "+235",
+    "currency": "XAF",
+    "timezone": "Africa/Ndjamena",
+    "continent": "Africa"
+  },
+  {
+    "code": "TF",
+    "name": "French Southern Territories",
+    "dialCode": "TODO",
+    "currency": "EUR",
+    "timezone": "TODO",
+    "continent": "Antarctica"
+  },
+  {
+    "code": "TG",
+    "name": "Togo",
+    "dialCode": "+228",
+    "currency": "XOF",
+    "timezone": "Africa/Lome",
+    "continent": "Africa"
+  },
+  {
+    "code": "TH",
+    "name": "Thailand",
+    "dialCode": "+66",
+    "currency": "THB",
+    "timezone": "Asia/Bangkok",
+    "continent": "Asia"
+  },
+  {
+    "code": "TJ",
+    "name": "Tajikistan",
+    "dialCode": "+992",
+    "currency": "TJS",
+    "timezone": "Asia/Dushanbe",
+    "continent": "Asia"
+  },
+  {
+    "code": "TK",
+    "name": "Tokelau",
+    "dialCode": "+690",
+    "currency": "NZD",
+    "timezone": "Pacific/Fakaofo",
+    "continent": "Oceania"
+  },
+  {
+    "code": "TL",
+    "name": "Timor-Leste",
+    "dialCode": "+670",
+    "currency": "USD",
+    "timezone": "Asia/Dili",
+    "continent": "Asia"
+  },
+  {
+    "code": "TM",
+    "name": "Turkmenistan",
+    "dialCode": "+993",
+    "currency": "TMT",
+    "timezone": "Asia/Ashgabat",
+    "continent": "Asia"
+  },
+  {
+    "code": "TN",
+    "name": "Tunisia",
+    "dialCode": "+216",
+    "currency": "TND",
+    "timezone": "Africa/Tunis",
+    "continent": "Africa"
+  },
+  {
+    "code": "TO",
+    "name": "Tonga",
+    "dialCode": "+676",
+    "currency": "TOP",
+    "timezone": "Pacific/Tongatapu",
+    "continent": "Oceania"
+  },
+  {
+    "code": "TR",
+    "name": "Turkey",
+    "dialCode": "+90",
+    "currency": "TRY",
+    "timezone": "Europe/Istanbul",
+    "continent": "Asia"
+  },
+  {
+    "code": "TT",
+    "name": "Trinidad and Tobago",
+    "dialCode": "+1-868",
+    "currency": "TTD",
+    "timezone": "America/Port_of_Spain",
+    "continent": "North America"
+  },
+  {
+    "code": "TV",
+    "name": "Tuvalu",
+    "dialCode": "+688",
+    "currency": "AUD",
+    "timezone": "Pacific/Funafuti",
+    "continent": "Oceania"
+  },
+  {
+    "code": "TW",
+    "name": "Taiwan",
+    "dialCode": "+886",
+    "currency": "TWD",
+    "timezone": "Asia/Taipei",
+    "continent": "Asia"
+  },
+  {
+    "code": "TZ",
+    "name": "Tanzania",
+    "dialCode": "+255",
+    "currency": "TZS",
+    "timezone": "Africa/Dar_es_Salaam",
+    "continent": "Africa"
+  },
+  {
+    "code": "UA",
+    "name": "Ukraine",
+    "dialCode": "+380",
+    "currency": "UAH",
+    "timezone": "Europe/Kiev",
+    "continent": "Europe"
+  },
+  {
+    "code": "UG",
+    "name": "Uganda",
+    "dialCode": "+256",
+    "currency": "UGX",
+    "timezone": "Africa/Kampala",
+    "continent": "Africa"
+  },
+  {
+    "code": "UM",
+    "name": "United States Minor Outlying Islands",
+    "dialCode": "TODO",
+    "currency": "USD",
+    "timezone": "TODO",
+    "continent": "Oceania"
+  },
+  {
+    "code": "UN",
+    "name": "United Nations",
+    "dialCode": "TODO",
+    "currency": "TODO",
+    "timezone": "TODO",
+    "continent": "TODO"
+  },
+  {
+    "code": "US",
+    "name": "United States",
+    "dialCode": "+1",
+    "currency": "USD",
+    "timezone": "America/New_York",
+    "continent": "North America"
+  },
+  {
+    "code": "UY",
+    "name": "Uruguay",
+    "dialCode": "+598",
+    "currency": "UYU",
+    "timezone": "America/Montevideo",
+    "continent": "South America"
+  },
+  {
+    "code": "UZ",
+    "name": "Uzbekistan",
+    "dialCode": "+998",
+    "currency": "UZS",
+    "timezone": "Asia/Tashkent",
+    "continent": "Asia"
+  },
+  {
+    "code": "VA",
+    "name": "Vatican City",
+    "dialCode": "+39",
+    "currency": "EUR",
+    "timezone": "Europe/Vatican",
+    "continent": "Europe"
+  },
+  {
+    "code": "VC",
+    "name": "Saint Vincent and the Grenadines",
+    "dialCode": "+1-784",
+    "currency": "XCD",
+    "timezone": "America/St_Vincent",
+    "continent": "North America"
+  },
+  {
+    "code": "VE",
+    "name": "Venezuela",
+    "dialCode": "+58",
+    "currency": "VES",
+    "timezone": "America/Caracas",
+    "continent": "South America"
+  },
+  {
+    "code": "VG",
+    "name": "British Virgin Islands",
+    "dialCode": "+1-284",
+    "currency": "USD",
+    "timezone": "America/Tortola",
+    "continent": "North America"
+  },
+  {
+    "code": "VI",
+    "name": "U.S. Virgin Islands",
+    "dialCode": "+1-340",
+    "currency": "USD",
+    "timezone": "America/St_Thomas",
+    "continent": "North America"
+  },
+  {
+    "code": "VN",
+    "name": "Vietnam",
+    "dialCode": "+84",
+    "currency": "VND",
+    "timezone": "Asia/Ho_Chi_Minh",
+    "continent": "Asia"
+  },
+  {
+    "code": "VU",
+    "name": "Vanuatu",
+    "dialCode": "+678",
+    "currency": "VUV",
+    "timezone": "Pacific/Efate",
+    "continent": "Oceania"
+  },
+  {
+    "code": "WF",
+    "name": "Wallis and Futuna",
+    "dialCode": "+681",
+    "currency": "XPF",
+    "timezone": "Pacific/Wallis",
+    "continent": "Oceania"
+  },
+  {
+    "code": "WS",
+    "name": "Samoa",
+    "dialCode": "+685",
+    "currency": "WST",
+    "timezone": "Pacific/Apia",
+    "continent": "Oceania"
+  },
+  {
+    "code": "XK",
+    "name": "Kosovo",
+    "dialCode": "+383",
+    "currency": "EUR",
+    "timezone": "Europe/Belgrade",
+    "continent": "Europe"
+  },
+  {
+    "code": "XX",
+    "name": "TODO",
+    "dialCode": "TODO",
+    "currency": "TODO",
+    "timezone": "TODO",
+    "continent": "TODO"
+  },
+  {
+    "code": "YE",
+    "name": "Yemen",
+    "dialCode": "+967",
+    "currency": "YER",
+    "timezone": "Asia/Aden",
+    "continent": "Asia"
+  },
+  {
+    "code": "YT",
+    "name": "Mayotte",
+    "dialCode": "+262",
+    "currency": "EUR",
+    "timezone": "Indian/Mayotte",
+    "continent": "Africa"
+  },
+  {
+    "code": "ZA",
+    "name": "South Africa",
+    "dialCode": "+27",
+    "currency": "ZAR",
+    "timezone": "Africa/Johannesburg",
+    "continent": "Africa"
+  },
+  {
+    "code": "ZM",
+    "name": "Zambia",
+    "dialCode": "+260",
+    "currency": "ZMW",
+    "timezone": "Africa/Lusaka",
+    "continent": "Africa"
+  },
+  {
+    "code": "ZW",
+    "name": "Zimbabwe",
+    "dialCode": "+263",
+    "currency": "ZWL",
+    "timezone": "Africa/Harare",
+    "continent": "Africa"
+  }
+]

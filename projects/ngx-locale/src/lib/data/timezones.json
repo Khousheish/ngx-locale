@@ -1,0 +1,123 @@
+[
+  {
+    "name": "America/New_York",
+    "offset": "UTC-5",
+    "countries": ["US"],
+    "abbreviation": "EST"
+  },
+  {
+    "name": "America/Chicago",
+    "offset": "UTC-6",
+    "countries": ["US"],
+    "abbreviation": "CST"
+  },
+  {
+    "name": "America/Denver",
+    "offset": "UTC-7",
+    "countries": ["US"],
+    "abbreviation": "MST"
+  },
+  {
+    "name": "America/Los_Angeles",
+    "offset": "UTC-8",
+    "countries": ["US"],
+    "abbreviation": "PST"
+  },
+  {
+    "name": "Europe/London",
+    "offset": "UTC+0",
+    "countries": ["GB"],
+    "abbreviation": "GMT"
+  },
+  {
+    "name": "Europe/Paris",
+    "offset": "UTC+1",
+    "countries": ["FR"],
+    "abbreviation": "CET"
+  },
+  {
+    "name": "Europe/Berlin",
+    "offset": "UTC+1",
+    "countries": ["DE"],
+    "abbreviation": "CET"
+  },
+  {
+    "name": "Europe/Madrid",
+    "offset": "UTC+1",
+    "countries": ["ES"],
+    "abbreviation": "CET"
+  },
+  {
+    "name": "Europe/Rome",
+    "offset": "UTC+1",
+    "countries": ["IT"],
+    "abbreviation": "CET"
+  },
+  {
+    "name": "Europe/Moscow",
+    "offset": "UTC+3",
+    "countries": ["RU"],
+    "abbreviation": "MSK"
+  },
+  {
+    "name": "Asia/Dubai",
+    "offset": "UTC+4",
+    "countries": ["AE"],
+    "abbreviation": "GST"
+  },
+  {
+    "name": "Asia/Kolkata",
+    "offset": "UTC+5:30",
+    "countries": ["IN"],
+    "abbreviation": "IST"
+  },
+  {
+    "name": "Asia/Shanghai",
+    "offset": "UTC+8",
+    "countries": ["CN"],
+    "abbreviation": "CST"
+  },
+  {
+    "name": "Asia/Tokyo",
+    "offset": "UTC+9",
+    "countries": ["JP"],
+    "abbreviation": "JST"
+  },
+  {
+    "name": "Asia/Seoul",
+    "offset": "UTC+9",
+    "countries": ["KR"],
+    "abbreviation": "KST"
+  },
+  {
+    "name": "Australia/Sydney",
+    "offset": "UTC+11",
+    "countries": ["AU"],
+    "abbreviation": "AEDT"
+  },
+  {
+    "name": "America/Toronto",
+    "offset": "UTC-5",
+    "countries": ["CA"],
+    "abbreviation": "EST"
+  },
+  {
+    "name": "America/Mexico_City",
+    "offset": "UTC-6",
+    "countries": ["MX"],
+    "abbreviation": "CST"
+  },
+  {
+    "name": "America/Sao_Paulo",
+    "offset": "UTC-3",
+    "countries": ["BR"],
+    "abbreviation": "BRT"
+  },
+  {
+    "name": "Africa/Cairo",
+    "offset": "UTC+2",
+    "countries": ["EG"],
+    "abbreviation": "EET"
+  }
+]
+
