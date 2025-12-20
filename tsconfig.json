@@ -11,6 +11,9 @@
     "noFallthroughCasesInSwitch": true,
     "sourceMap": true,
     "declaration": false,
+    "paths": {
+      "ngx-locale": ["./projects/ngx-locale/src/public-api.ts"]
+    },
     "downlevelIteration": true,
     "experimentalDecorators": true,
     "moduleResolution": "bundler",
@@ -20,7 +23,8 @@
     "module": "ES2022",
     "lib": ["ES2022", "dom"],
     "useDefineForClassFields": false,
-    "skipLibCheck": true
+    "skipLibCheck": true,
+    "resolveJsonModule": true
   },
   "angularCompilerOptions": {
     "enableI18nLegacyMessageIdFormat": false,
@@ -29,6 +33,14 @@
     "strictTemplates": true
   },
   "references": [
-    { "path": "tsconfig.spec.json" }
+    {
+      "path": "tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/ngx-locale/tsconfig.lib.json"
+    },
+    {
+      "path": "./projects/ngx-locale/tsconfig.spec.json"
+    }
   ]
 }

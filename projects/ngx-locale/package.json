@@ -1,0 +1,27 @@
+{
+  "name": "ngx-locale",
+  "version": "0.0.1",
+  "description": "Angular library for timezones, currencies, countries, flags, and telephone codes",
+  "keywords": [
+    "angular",
+    "timezone",
+    "currency",
+    "country",
+    "locale",
+    "phone"
+  ],
+  "peerDependencies": {
+    "@angular/common": "^21.0.0",
+    "@angular/core": "^21.0.0"
+  },
+  "author": "Hassan Khousheish",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Khousheish/ngx-locale"
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
+  },
+  "sideEffects": false
+}
