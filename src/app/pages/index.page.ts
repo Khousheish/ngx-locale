@@ -1,11 +1,18 @@
-import { Component, OnInit, signal, inject } from '@angular/core';
+import {
+  Component,
+  OnInit,
+  signal,
+  inject,
+  computed,
+  ChangeDetectionStrategy,
+} from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { FormsModule } from '@angular/forms';
+import { form, Field } from '@angular/forms/signals';
 import {
   CountryService,
   CurrencyService,
   TimezoneService,
-  CountryListComponent,
+  CountrySelectComponent,
   CurrencyListComponent,
   TimezoneListComponent,
   Country,
@@ -13,12 +20,20 @@ import {
   Timezone,
 } from 'ngx-locale';
 
+/** Form model interface */
+interface DemoFormModel {
+  countryCode: string;
+  currencySearch: string;
+  timezoneSearch: string;
+}
+
 @Component({
   selector: 'app-home',
+  changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [
     CommonModule,
-    FormsModule,
-    CountryListComponent,
+    Field,
+    CountrySelectComponent,
     CurrencyListComponent,
     TimezoneListComponent,
   ],
@@ -36,33 +51,35 @@ import {
         <!-- Countries Section -->
         <section class="demo-section">
           <div class="section-header">
-            <h2>🌎 Countries</h2>
-            <input
-              type="text"
-              [(ngModel)]="countrySearch"
-              (input)="filterCountries()"
-              placeholder="Search countries..."
-              class="search-input"
-            />
+            <h2>🌎 Country Select</h2>
           </div>
-          <div class="selected-info" *ngIf="selectedCountry()">
+          <div class="form-group">
+            <label class="form-label">Select a country:</label>
+            <lib-country-select
+              [countries]="allCountries()"
+              [pinnedCountryCodes]="['US', 'GB', 'CA']"
+              [value]="demoForm.countryCode().value()"
+              (countrySelected)="onCountrySelected($event)"
+              placeholder="Choose your country..."
+            ></lib-country-select>
+          </div>
+          @if (selectedCountry()) {
+          <div class="selected-info">
             <h3>Selected Country:</h3>
             <p>
-              <strong
-                >{{ selectedCountry()?.flag }}
-                {{ selectedCountry()?.name }}</strong
-              >
+              <strong>{{ selectedCountry()?.name }}</strong>
               ({{ selectedCountry()?.code }})
             </p>
             <p>Dial Code: {{ selectedCountry()?.dialCode }}</p>
             <p>Currency: {{ selectedCountry()?.currency }}</p>
             <p>Timezone: {{ selectedCountry()?.timezone }}</p>
             <p>Continent: {{ selectedCountry()?.continent }}</p>
+            <p class="form-value">
+              Signal Form Value:
+              <code>{{ demoForm.countryCode().value() }}</code>
+            </p>
           </div>
-          <lib-country-list
-            [countries]="filteredCountries()"
-            (countrySelected)="onCountrySelected($event)"
-          ></lib-country-list>
+          }
         </section>
 
         <!-- Currencies Section -->
@@ -71,25 +88,27 @@ import {
             <h2>💱 Currencies</h2>
             <input
               type="text"
-              [(ngModel)]="currencySearch"
-              (input)="filterCurrencies()"
+              [field]="demoForm.currencySearch"
               placeholder="Search currencies..."
               class="search-input"
             />
           </div>
-          <div class="selected-info" *ngIf="selectedCurrency()">
+          @if (selectedCurrency()) {
+          <div class="selected-info">
             <h3>Selected Currency:</h3>
             <p>
-              <strong
-                >{{ selectedCurrency()?.symbol }}
-                {{ selectedCurrency()?.name }}</strong
-              >
+              <strong>
+                {{ selectedCurrency()?.symbol }}
+                {{ selectedCurrency()?.name }}
+              </strong>
               ({{ selectedCurrency()?.code }})
             </p>
             <p>
-              Example: {{ formatAmount(1000, selectedCurrency()?.code || '') }}
+              Example:
+              {{ formatAmount(1000, selectedCurrency()?.code || '') }}
             </p>
           </div>
+          }
           <lib-currency-list
             [currencies]="filteredCurrencies()"
             (currencySelected)="onCurrencySelected($event)"
@@ -102,13 +121,13 @@ import {
             <h2>🕐 Timezones</h2>
             <input
               type="text"
-              [(ngModel)]="timezoneSearch"
-              (input)="filterTimezones()"
+              [field]="demoForm.timezoneSearch"
               placeholder="Search timezones..."
               class="search-input"
             />
           </div>
-          <div class="selected-info" *ngIf="selectedTimezone()">
+          @if (selectedTimezone()) {
+          <div class="selected-info">
             <h3>Selected Timezone:</h3>
             <p>
               <strong>{{ selectedTimezone()?.name }}</strong>
@@ -116,9 +135,11 @@ import {
             <p>Offset: {{ selectedTimezone()?.offset }}</p>
             <p>Abbreviation: {{ selectedTimezone()?.abbreviation }}</p>
             <p>
-              Current Time: {{ getCurrentTime(selectedTimezone()?.name || '') }}
+              Current Time:
+              {{ getCurrentTime(selectedTimezone()?.name || '') }}
             </p>
           </div>
+          }
           <lib-timezone-list
             [timezones]="filteredTimezones()"
             (timezoneSelected)="onTimezoneSelected($event)"
@@ -214,64 +235,87 @@ import {
         margin: 0.25rem 0;
         color: #d1d5db;
       }
+      .form-group {
+        margin-bottom: 1.5rem;
+      }
+      .form-label {
+        display: block;
+        margin-bottom: 0.5rem;
+        color: #9ca3af;
+        font-weight: 500;
+      }
+      .form-value {
+        margin-top: 0.75rem;
+        padding-top: 0.75rem;
+        border-top: 1px solid #2d3561;
+      }
+      .form-value code {
+        background: #1a2235;
+        padding: 0.25rem 0.5rem;
+        border-radius: 4px;
+        color: #10b981;
+        font-family: 'Fira Code', 'Consolas', monospace;
+      }
     `,
   ],
 })
 export default class Home implements OnInit {
-  selectedCountry = signal<Country | null>(null);
-  selectedCurrency = signal<Currency | null>(null);
-  selectedTimezone = signal<Timezone | null>(null);
-
-  filteredCountries = signal<Country[]>([]);
-  filteredCurrencies = signal<Currency[]>([]);
-  filteredTimezones = signal<Timezone[]>([]);
-
-  countrySearch = '';
-  currencySearch = '';
-  timezoneSearch = '';
-
   private countryService = inject(CountryService);
   private currencyService = inject(CurrencyService);
   private timezoneService = inject(TimezoneService);
 
+  // Signal Forms: Model signal
+  formModel = signal<DemoFormModel>({
+    countryCode: '',
+    currencySearch: '',
+    timezoneSearch: '',
+  });
+
+  // Signal Forms: Create field tree from model
+  demoForm = form(this.formModel);
+
+  // Selected items (derived from form or events)
+  selectedCurrency = signal<Currency | null>(null);
+  selectedTimezone = signal<Timezone | null>(null);
+
+  // Data signals
+  allCountries = signal<Country[]>([]);
+  allCurrencies = signal<Currency[]>([]);
+  allTimezones = signal<Timezone[]>([]);
+
+  // Computed: Get selected country from form value
+  selectedCountry = computed(() => {
+    const code = this.demoForm.countryCode().value();
+    if (!code) return null;
+    return this.allCountries().find((c) => c.code === code) || null;
+  });
+
+  // Computed filtered lists using Signal Forms field values
+  filteredCurrencies = computed(() => {
+    const query = this.demoForm.currencySearch().value().trim();
+    if (!query) {
+      return this.allCurrencies();
+    }
+    return this.currencyService.searchCurrencies(query);
+  });
+
+  filteredTimezones = computed(() => {
+    const query = this.demoForm.timezoneSearch().value().trim();
+    if (!query) {
+      return this.allTimezones();
+    }
+    return this.timezoneService.searchTimezones(query);
+  });
+
   ngOnInit(): void {
-    this.filteredCountries.set(this.countryService.getAllCountries());
-    this.filteredCurrencies.set(this.currencyService.getAllCurrencies());
-    this.filteredTimezones.set(this.timezoneService.getAllTimezones());
-  }
-
-  filterCountries(): void {
-    if (!this.countrySearch.trim()) {
-      this.filteredCountries.set(this.countryService.getAllCountries());
-    } else {
-      this.filteredCountries.set(
-        this.countryService.searchCountries(this.countrySearch)
-      );
-    }
-  }
-
-  filterCurrencies(): void {
-    if (!this.currencySearch.trim()) {
-      this.filteredCurrencies.set(this.currencyService.getAllCurrencies());
-    } else {
-      this.filteredCurrencies.set(
-        this.currencyService.searchCurrencies(this.currencySearch)
-      );
-    }
-  }
-
-  filterTimezones(): void {
-    if (!this.timezoneSearch.trim()) {
-      this.filteredTimezones.set(this.timezoneService.getAllTimezones());
-    } else {
-      this.filteredTimezones.set(
-        this.timezoneService.searchTimezones(this.timezoneSearch)
-      );
-    }
+    this.allCountries.set(this.countryService.getAllCountries());
+    this.allCurrencies.set(this.currencyService.getAllCurrencies());
+    this.allTimezones.set(this.timezoneService.getAllTimezones());
   }
 
   onCountrySelected(country: Country): void {
-    this.selectedCountry.set(country);
+    // Update the Signal Forms field value
+    this.demoForm.countryCode().value.set(country.code);
   }
 
   onCurrencySelected(currency: Currency): void {

@@ -67,7 +67,7 @@
     "code": "AQ",
     "name": "Antarctica",
     "dialCode": "TODO",
-    "currency": "TODO",
+    "currency": "USD",
     "timezone": "TODO",
     "continent": "Antarctica"
   },
@@ -80,28 +80,12 @@
     "continent": "South America"
   },
   {
-    "code": "ARAB",
-    "name": "Arab League",
-    "dialCode": "TODO",
-    "currency": "TODO",
-    "timezone": "TODO",
-    "continent": "TODO"
-  },
-  {
     "code": "AS",
     "name": "American Samoa",
     "dialCode": "+1-684",
     "currency": "USD",
     "timezone": "Pacific/Pago_Pago",
     "continent": "Oceania"
-  },
-  {
-    "code": "ASEAN",
-    "name": "ASEAN",
-    "dialCode": "TODO",
-    "currency": "TODO",
-    "timezone": "TODO",
-    "continent": "TODO"
   },
   {
     "code": "AT",
@@ -283,7 +267,7 @@
     "code": "BV",
     "name": "Bouvet Island",
     "dialCode": "TODO",
-    "currency": "TODO",
+    "currency": "NOK",
     "timezone": "TODO",
     "continent": "Antarctica"
   },
@@ -334,14 +318,6 @@
     "currency": "CDF",
     "timezone": "Africa/Kinshasa",
     "continent": "Africa"
-  },
-  {
-    "code": "CEFTA",
-    "name": "CEFTA",
-    "dialCode": "TODO",
-    "currency": "TODO",
-    "timezone": "TODO",
-    "continent": "TODO"
   },
   {
     "code": "CF",
@@ -419,9 +395,9 @@
     "code": "CP",
     "name": "Clipperton Island",
     "dialCode": "TODO",
-    "currency": "TODO",
+    "currency": "EUR",
     "timezone": "TODO",
-    "continent": "TODO"
+    "continent": "North America"
   },
   {
     "code": "CR",
@@ -491,9 +467,9 @@
     "code": "DG",
     "name": "Diego Garcia",
     "dialCode": "TODO",
-    "currency": "TODO",
+    "currency": "USD",
     "timezone": "TODO",
-    "continent": "TODO"
+    "continent": "Asia"
   },
   {
     "code": "DJ",
@@ -536,14 +512,6 @@
     "continent": "Africa"
   },
   {
-    "code": "EAC",
-    "name": "East African Community",
-    "dialCode": "TODO",
-    "currency": "TODO",
-    "timezone": "TODO",
-    "continent": "TODO"
-  },
-  {
     "code": "EC",
     "name": "Ecuador",
     "dialCode": "+593",
@@ -570,9 +538,9 @@
   {
     "code": "EH",
     "name": "Western Sahara",
-    "dialCode": "TODO",
-    "currency": "TODO",
-    "timezone": "TODO",
+    "dialCode": "+212",
+    "currency": "MAD",
+    "timezone": "Africa/El_Aaiun",
     "continent": "Africa"
   },
   {
@@ -594,25 +562,25 @@
   {
     "code": "ES-CT",
     "name": "Catalonia",
-    "dialCode": "TODO",
-    "currency": "TODO",
-    "timezone": "TODO",
+    "dialCode": "+34",
+    "currency": "EUR",
+    "timezone": "Europe/Madrid",
     "continent": "Europe"
   },
   {
     "code": "ES-GA",
     "name": "Galicia",
-    "dialCode": "TODO",
-    "currency": "TODO",
-    "timezone": "TODO",
+    "dialCode": "+34",
+    "currency": "EUR",
+    "timezone": "Europe/Madrid",
     "continent": "Europe"
   },
   {
     "code": "ES-PV",
     "name": "Basque Country",
-    "dialCode": "TODO",
-    "currency": "TODO",
-    "timezone": "TODO",
+    "dialCode": "+34",
+    "currency": "EUR",
+    "timezone": "Europe/Madrid",
     "continent": "Europe"
   },
   {
@@ -622,14 +590,6 @@
     "currency": "ETB",
     "timezone": "Africa/Addis_Ababa",
     "continent": "Africa"
-  },
-  {
-    "code": "EU",
-    "name": "European Union",
-    "dialCode": "TODO",
-    "currency": "TODO",
-    "timezone": "TODO",
-    "continent": "TODO"
   },
   {
     "code": "FI",
@@ -698,33 +658,33 @@
   {
     "code": "GB-ENG",
     "name": "England",
-    "dialCode": "TODO",
-    "currency": "TODO",
-    "timezone": "TODO",
+    "dialCode": "+44",
+    "currency": "GBP",
+    "timezone": "Europe/London",
     "continent": "Europe"
   },
   {
     "code": "GB-NIR",
     "name": "Northern Ireland",
-    "dialCode": "TODO",
-    "currency": "TODO",
-    "timezone": "TODO",
+    "dialCode": "+44",
+    "currency": "GBP",
+    "timezone": "Europe/London",
     "continent": "Europe"
   },
   {
     "code": "GB-SCT",
     "name": "Scotland",
-    "dialCode": "TODO",
-    "currency": "TODO",
-    "timezone": "TODO",
+    "dialCode": "+44",
+    "currency": "GBP",
+    "timezone": "Europe/London",
     "continent": "Europe"
   },
   {
     "code": "GB-WLS",
     "name": "Wales",
-    "dialCode": "TODO",
-    "currency": "TODO",
-    "timezone": "TODO",
+    "dialCode": "+44",
+    "currency": "GBP",
+    "timezone": "Europe/London",
     "continent": "Europe"
   },
   {
@@ -826,9 +786,9 @@
   {
     "code": "GS",
     "name": "South Georgia",
-    "dialCode": "TODO",
-    "currency": "TODO",
-    "timezone": "TODO",
+    "dialCode": "+500",
+    "currency": "FKP",
+    "timezone": "Atlantic/South_Georgia",
     "continent": "Antarctica"
   },
   {
@@ -875,8 +835,8 @@
     "code": "HM",
     "name": "Heard Island",
     "dialCode": "TODO",
-    "currency": "TODO",
-    "timezone": "TODO",
+    "currency": "AUD",
+    "timezone": "Indian/Kerguelen",
     "continent": "Antarctica"
   },
   {
@@ -891,7 +851,7 @@
     "code": "HR",
     "name": "Croatia",
     "dialCode": "+385",
-    "currency": "HRK",
+    "currency": "EUR",
     "timezone": "Europe/Zagreb",
     "continent": "Europe"
   },
@@ -914,9 +874,9 @@
   {
     "code": "IC",
     "name": "Canary Islands",
-    "dialCode": "TODO",
-    "currency": "TODO",
-    "timezone": "TODO",
+    "dialCode": "+34",
+    "currency": "EUR",
+    "timezone": "Atlantic/Canary",
     "continent": "Africa"
   },
   {
@@ -1504,14 +1464,6 @@
     "continent": "North America"
   },
   {
-    "code": "PC",
-    "name": "TODO",
-    "dialCode": "TODO",
-    "currency": "TODO",
-    "timezone": "TODO",
-    "continent": "TODO"
-  },
-  {
     "code": "PE",
     "name": "Peru",
     "dialCode": "+51",
@@ -1876,7 +1828,7 @@
     "name": "French Southern Territories",
     "dialCode": "TODO",
     "currency": "EUR",
-    "timezone": "TODO",
+    "timezone": "Indian/Kerguelen",
     "continent": "Antarctica"
   },
   {
@@ -2002,18 +1954,10 @@
   {
     "code": "UM",
     "name": "United States Minor Outlying Islands",
-    "dialCode": "TODO",
+    "dialCode": "+1",
     "currency": "USD",
-    "timezone": "TODO",
+    "timezone": "Pacific/Wake",
     "continent": "Oceania"
-  },
-  {
-    "code": "UN",
-    "name": "United Nations",
-    "dialCode": "TODO",
-    "currency": "TODO",
-    "timezone": "TODO",
-    "continent": "TODO"
   },
   {
     "code": "US",
@@ -2118,14 +2062,6 @@
     "currency": "EUR",
     "timezone": "Europe/Belgrade",
     "continent": "Europe"
-  },
-  {
-    "code": "XX",
-    "name": "TODO",
-    "dialCode": "TODO",
-    "currency": "TODO",
-    "timezone": "TODO",
-    "continent": "TODO"
   },
   {
     "code": "YE",

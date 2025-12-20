@@ -1,0 +1,112 @@
+<div class="country-select" [class.disabled]="disabled" [class.open]="isOpen">
+  <button
+    type="button"
+    class="select-trigger"
+    (click)="toggleDropdown()"
+    [disabled]="disabled"
+  >
+    @if (selectedCountry) { @if (selectedTemplate) {
+    <ng-container
+      *ngTemplateOutlet="
+        selectedTemplate.templateRef;
+        context: getSelectedContext(selectedCountry)
+      "
+    ></ng-container>
+    } @else {
+    <img
+      [src]="getFlagUrl(selectedCountry.code)"
+      [alt]="selectedCountry.name + ' flag'"
+      class="flag"
+    />
+    <span class="selected-name">{{ selectedCountry.name }}</span>
+    <span class="selected-code">({{ selectedCountry.code }})</span>
+    } } @else {
+    <span class="placeholder">{{ placeholder }}</span>
+    }
+    <span class="chevron">▼</span>
+  </button>
+
+  @if (isOpen) {
+  <div class="dropdown">
+    <div class="search-container">
+      <input
+        type="text"
+        class="search-input"
+        [(ngModel)]="searchQuery"
+        (input)="filterCountries()"
+        placeholder="Search countries..."
+        (click)="$event.stopPropagation()"
+      />
+    </div>
+    <ul class="options-list">
+      <!-- Pinned countries -->
+      @for (country of filteredPinnedCountries; track country.code) {
+      <li
+        class="option pinned"
+        [class.selected]="country.code === value"
+        (click)="selectCountry(country)"
+      >
+        @if (optionTemplate) {
+        <ng-container
+          *ngTemplateOutlet="
+            optionTemplate.templateRef;
+            context: getOptionContext(country)
+          "
+        ></ng-container>
+        } @else {
+        <img
+          [src]="getFlagUrl(country.code)"
+          [alt]="country.name + ' flag'"
+          class="flag"
+        />
+        <span class="option-name">{{ country.name }}</span>
+        <span class="option-code">{{ country.code }}</span>
+        }
+      </li>
+      }
+
+      <!-- Divider between pinned and other countries -->
+      @if (hasPinnedCountries && filteredOtherCountries.length > 0) {
+      <li class="divider" aria-hidden="true"></li>
+      }
+
+      <!-- Other countries -->
+      @for (country of filteredOtherCountries; track country.code) {
+      <li
+        class="option"
+        [class.selected]="country.code === value"
+        (click)="selectCountry(country)"
+      >
+        @if (optionTemplate) {
+        <ng-container
+          *ngTemplateOutlet="
+            optionTemplate.templateRef;
+            context: getOptionContext(country)
+          "
+        ></ng-container>
+        } @else {
+        <img
+          [src]="getFlagUrl(country.code)"
+          [alt]="country.name + ' flag'"
+          class="flag"
+        />
+        <span class="option-name">{{ country.name }}</span>
+        <span class="option-code">{{ country.code }}</span>
+        }
+      </li>
+      }
+
+      <!-- No results -->
+      @if (hasNoResults) { @if (noResultsTemplate) {
+      <li class="no-results-custom">
+        <ng-container
+          *ngTemplateOutlet="noResultsTemplate.templateRef"
+        ></ng-container>
+      </li>
+      } @else {
+      <li class="no-results">No countries found</li>
+      } }
+    </ul>
+  </div>
+  }
+</div>
